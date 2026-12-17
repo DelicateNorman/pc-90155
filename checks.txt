@@ -1,0 +1,17 @@
+L=4: [[104,1,4]], 4 disjoint Fano witnesses per side
+L=6: [[231,1,6]], 9 disjoint Fano witnesses per side
+L=8: [[408,1,8]], 16 disjoint Fano witnesses per side
+L=12: [[912,1,12]], 36 disjoint Fano witnesses per side
+L=16: [[1616,1,16]], 64 disjoint Fano witnesses per side
+
+n=1: 1 codes, 1 shortenings, 1 lifts, 1 dual steps, 0 strict X drops
+n=2: 7 codes, 13 shortenings, 18 lifts, 11 dual steps, 2 strict X drops
+n=3: 50 codes, 170 shortenings, 342 lifts, 113 dual steps, 45 strict X drops
+n=4: 446 codes, 2728 shortenings, 8334 lifts, 1290 dual steps, 936 strict X drops
+n=5: 5395 codes, 58360 shortenings, 280778 lifts, 17726 dual steps, 23610 strict X drops
+non-systematic one-bit lift obstruction passed
+
+924 column multisets; 16632 ball kernels spanned at the stated length
+shorter cutoff at radius one rejected by triangle
+101 sorted local patterns with maximum multiplicity through 49
+11475 isotropic triples; 11235 non-CSS row spaces; double logical sets checked
